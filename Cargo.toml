@@ -1,0 +1,12 @@
+[package]
+name = "stratix_client"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+rseip = "0.3.1"
+anyhow = "1.0.102"
+tokio = { version = "1.50.0", features = ["full"] }
+futures-util = "0.3.32"
+bytes = "1.11.1"
+rseip-core = "0.1.3"
